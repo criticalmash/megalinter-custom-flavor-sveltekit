@@ -2,6 +2,8 @@
 
 This custom MegaLinter aims to have an optimized Docker image size.
 
+intended for SvelteKit/MDSVX projects
+
 It is built from official MegaLinter images, but is maintained on [criticalmash/megalinter-custom-flavor-sveltekit](https://github.com/criticalmash/megalinter-custom-flavor-sveltekit) by Critical Mash
 
 ## Embedded linters
